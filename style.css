@@ -1,0 +1,27 @@
+*, *::before, *::after {box-sizing: border-box;}
+  
+  body {margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background-color: #020617; color: #e5e7eb; text-align: center; padding: 1.5rem;}
+  
+  h1 {margin-bottom: 1.5rem; letter-spacing: 2px;}
+  
+  div {width: 150px; height: 150px; margin: 10px auto; border: 6px solid #22d3ee; box-shadow: 0 0 10px rgba(34, 211, 238, 0.5);}
+
+  #sign {background-color: #0f172a; transition: box-shadow 0.8 ease, transform 0.8 ease, background-color 0.8 ease;}
+
+  #sign:hover {transform: scale(1.08); box-shadow: 0 0 20px lightblue; background-color: #181e2c;}
+
+  #button {background-color: #22c55e; position: relative; transition: background-color 0.2 ease, top 0.5s ease,}
+
+  #button:hover {background-color: #2da75a; top: 15px}
+  
+  #loader {background-color: #eab308; animation: loading 3s infinite;}
+
+  @keyframes loading {0% {width: 15px;} 50% {width: 150px;} 100% {width: 15px}}
+  
+  #orbit {background-color: #6366f1; animation: orbit 4s infinite;}
+
+  @keyframes orbit {0% {transform: rotate(0deg)} 100% {transform: rotate(360deg)}}
+  
+  #badge {background-color: #f97316; animation: badge-pop 4s; animation-iteration-count: 3;}
+
+  @keyframes badge-pop {0% {transform: scale(0.9);} 100% {transform: scale(1);}}
